@@ -1,0 +1,11 @@
+node_modules/
+.next/
+.env
+.env.local
+.env*.local
+*.pyc
+__pycache__/
+.storage/
+*.decrypted.pdf
+dist/
+.vercel/
